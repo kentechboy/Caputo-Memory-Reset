@@ -1,0 +1,153 @@
+{
+  "receipt": "exp37_calibration_S000.json",
+  "receipt_sha256": "e604369a1dd207865f004cf5cb18a8ed12c23424b6eefa3bdf40301c22ba3e9f",
+  "reference": [
+    0.773281,
+    0.212782
+  ],
+  "prior": [
+    0.55,
+    0.85
+  ],
+  "lags": [
+    1e-05,
+    2e-05,
+    4e-05,
+    8e-05,
+    0.00016,
+    0.00032,
+    0.00064,
+    0.00128,
+    0.00256
+  ],
+  "radii": [
+    0.04,
+    0.12,
+    0.24
+  ],
+  "restoration": 0.0002,
+  "sensor_mismatch": 2.000000003e-06,
+  "M_pre": 1.077146229627157,
+  "L_pre": 0.9044888059008801,
+  "rate_min": 0.0001,
+  "rate_max": 100000000.0,
+  "modes": 256,
+  "fixed_sensor_time": 1e-06,
+  "fixed_sigma": 0.0001,
+  "width": 0.1,
+  "eta": 0.05,
+  "input_gain_interval": [
+    0.99,
+    1.01
+  ],
+  "input_menu": [
+    0,
+    0.1,
+    0.3,
+    1,
+    3,
+    10,
+    30,
+    100
+  ],
+  "input_gain_common_across_repetitions": true,
+  "input_begins_after_prehistory": true,
+  "prehistory_duration": 0.2,
+  "prehistory_radius": 0.6,
+  "initial_radius": 0.0002,
+  "post_horizon_policy": "4h for synchronized comparison; separate timing-calibrated study must extend and recheck horizon",
+  "coefficient_intervals": {
+    "U": [
+      0.9,
+      0.94
+    ],
+    "k": [
+      0.08,
+      0.12
+    ],
+    "nu": [
+      0.15,
+      0.25
+    ],
+    "b": [
+      0.08,
+      0.12
+    ],
+    "lam": [
+      0.12,
+      0.18
+    ],
+    "g": [
+      0.08,
+      0.12
+    ]
+  },
+  "snapshot": {
+    "state": [
+      [
+        0.773281,
+        0.212782
+      ],
+      [
+        0.77345,
+        0.21278999999999998
+      ],
+      [
+        0.7731129999999999,
+        0.212775
+      ],
+      [
+        0.773289,
+        0.21297
+      ],
+      [
+        0.773273,
+        0.21259499999999998
+      ]
+    ],
+    "sensor": [
+      0.77328,
+      0.7734489999999999,
+      0.7731119999999999,
+      0.773288,
+      0.773272
+    ],
+    "state_step": 1e-06,
+    "sensor_step": 1e-06
+  },
+  "unit_input_bounds": [
+    {
+      "radius": 0.04,
+      "M": 1.864268266877278,
+      "M_without_input": 0.854268266877278,
+      "L": 0.6638837360055195,
+      "a0": 1.6986303857300633,
+      "a0_without_input": 0.7086303857300633,
+      "c": 1.0
+    },
+    {
+      "radius": 0.12,
+      "M": 1.8993213868994692,
+      "M_without_input": 0.8893213868994692,
+      "L": 0.7598614230801007,
+      "a0": 1.6986303857300633,
+      "a0_without_input": 0.7086303857300633,
+      "c": 1.0
+    },
+    {
+      "radius": 0.24,
+      "M": 1.9459517367122303,
+      "M_without_input": 0.9359517367122302,
+      "L": 0.9237942123742504,
+      "a0": 1.6986303857300633,
+      "a0_without_input": 0.7086303857300633,
+      "c": 1.0
+    }
+  ],
+  "notes": [
+    "S000 is the first preordered receipt, not selected using feasibility.",
+    "Preparation tolerance is verified by separate quantized state and scalar sensor readings, not the noisy acquisition.",
+    "Full retained history is assessed both by the existing arbitrary-register allowance and an age-aware continuation bound, if independently verified.",
+    "No physical input-power or actuator-delay model is supplied. Input is a declared dimensionless constant drive."
+  ]
+}

@@ -1,0 +1,17 @@
+tau,kind,branch,max_output_difference,max_exponent_difference
+1e-06,modes,uncleared_continuation,2.5153584737314105e-07,8.27615916931812e-06
+1e-06,modes,partial_clear_continuous_sensor,2.462141741599311e-07,3.1177013175565094e-06
+1e-06,modes,complete_clear_continuous_sensor,2.4607060367110023e-07,3.013536092888458e-06
+1e-06,modes,complete_clear_equilibrated_sensor,2.460706026718995e-07,3.0713853117481094e-06
+1e-06,tolerance,uncleared_continuation,2.1255727178370876e-09,1.917902871162447e-05
+1e-06,tolerance,partial_clear_continuous_sensor,8.501555015527629e-10,2.8852668041423613e-06
+1e-06,tolerance,complete_clear_continuous_sensor,8.593606937168374e-10,2.9728827686259507e-06
+1e-06,tolerance,complete_clear_equilibrated_sensor,8.644820415071308e-10,3.0297775290843987e-06
+0.0001,modes,uncleared_continuation,2.514464868541566e-07,8.279295061419667e-06
+0.0001,modes,partial_clear_continuous_sensor,2.461567540912313e-07,5.325095002728375e-07
+0.0001,modes,complete_clear_continuous_sensor,2.4601509640564956e-07,5.629991055577932e-07
+0.0001,modes,complete_clear_equilibrated_sensor,2.4601509140964595e-07,1.8642899215493003e-06
+0.0001,tolerance,uncleared_continuation,2.1289243701261285e-09,1.9186221025591088e-05
+0.0001,tolerance,partial_clear_continuous_sensor,8.972457221645413e-10,1.7505505378601072e-07
+0.0001,tolerance,complete_clear_continuous_sensor,9.020377778057309e-10,1.787956669385693e-07
+0.0001,tolerance,complete_clear_equilibrated_sensor,8.958321862095886e-10,2.7890892106974263e-07

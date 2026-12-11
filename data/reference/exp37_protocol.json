@@ -1,0 +1,108 @@
+{
+  "prehistory_duration": 0.2,
+  "initial_state": [
+    0.4,
+    0.2
+  ],
+  "initial_offsets": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0002,
+      0.0
+    ],
+    [
+      -0.0002,
+      0.0
+    ],
+    [
+      0.0,
+      0.0002
+    ],
+    [
+      0.0,
+      -0.0002
+    ]
+  ],
+  "prior": [
+    0.55,
+    0.85
+  ],
+  "orders_for_generation_only": [
+    0.55,
+    0.7,
+    0.8,
+    0.85
+  ],
+  "strengths": [
+    1.0,
+    2.0
+  ],
+  "parameter_cases": [
+    "middle",
+    "corner_low",
+    "corner_high"
+  ],
+  "branches": {
+    "partial_continuous": [
+      0.002,
+      false
+    ],
+    "partial_prepared": [
+      0.002,
+      true
+    ],
+    "poor_clearing_prepared": [
+      0.03,
+      true
+    ],
+    "uncleared_continuous": [
+      1.0,
+      false
+    ]
+  },
+  "lags": [
+    1e-05,
+    2e-05,
+    4e-05,
+    8e-05,
+    0.00016,
+    0.00032,
+    0.00064,
+    0.00128,
+    0.00256
+  ],
+  "sigma": 0.0001,
+  "width": 0.1,
+  "eta": 0.05,
+  "noise_draws": 750,
+  "noise_seed": 2026112407,
+  "budget_factors": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "state_snapshot_step": 1e-06,
+  "sensor_snapshot_step": 1e-06,
+  "prepared_output_step": 1e-07,
+  "sensor_time": 1e-06,
+  "post_horizon": 0.0128,
+  "prehistory_radius": 0.6,
+  "local_radius": 0.12,
+  "modes": 256,
+  "rate_band": [
+    0.0001,
+    100000000.0
+  ],
+  "calibration": "Bounded quantized full-state and scalar sensor snapshots of all five evolved preparations; nominal snapshot sets the common reference. Actual alpha and coefficients are absent from planner inputs.",
+  "acquisition": "R repetitions of the five initial-condition/prehistory preparations in deterministic cyclic order. Each repetition evolves to T, then intervenes at its attained state. Preparation duration T*R and observation duration 4*h*R counted separately.",
+  "source_sha256": {
+    "experiments/37_evolved_certified_acquisition.py": "8ae8dfa73fe28a924c7b6a29f54d7b0ce7ea2d98f725991e6808907700268a81",
+    "solver/evolved_acquisition.py": "d5e5fae4402c1020a559d5562e93795bd6d8a3f699fcc35bdeea9f17bdb1cf58",
+    "solver/guaranteed_return.py": "8788a78b1c4a079ace10b39cad0f1bc9e8e630303f1f842a0dd81f460cf13e68",
+    "experiments/36_shared_prehistory.py": "93c15389b62a79a712d703d4a5762439a9f03a319f7a08d15a74b42838e196a9",
+    "experiments/35_guaranteed_coupled.py": "6c9de822a9a56bc2925e49c37f541d5cb72a5ca96975be0e0af23c735a856d5b"
+  }
+}

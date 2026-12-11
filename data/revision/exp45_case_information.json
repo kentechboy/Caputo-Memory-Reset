@@ -1,0 +1,290 @@
+[
+  {
+    "specimen": "S000",
+    "reference": [
+      0.773281,
+      0.212782
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7086303857300631,
+    "observed_restoration": 0.00018887724256402003,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S001",
+    "reference": [
+      0.697732,
+      0.206979
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7479112724089481,
+    "observed_restoration": 0.00019080182001786965,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S002",
+    "reference": [
+      0.65154,
+      0.20449099999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7690290854319338,
+    "observed_restoration": 0.00019280083390561014,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S003",
+    "reference": [
+      0.630142,
+      0.203569
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7781144506217941,
+    "observed_restoration": 0.00019377186275841275,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S004",
+    "reference": [
+      0.7513909999999999,
+      0.20958
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7205428128315825,
+    "observed_restoration": 0.00018580437850748954,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S005",
+    "reference": [
+      0.682236,
+      0.205281
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7551681625602098,
+    "observed_restoration": 0.00018877358439091342,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S006",
+    "reference": [
+      0.639273,
+      0.20341399999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.77424744080214,
+    "observed_restoration": 0.00019077288487007947,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S007",
+    "reference": [
+      0.619224,
+      0.20271699999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.782551920904982,
+    "observed_restoration": 0.0001917489870078508,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S008",
+    "reference": [
+      0.796431,
+      0.216362
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.6954427287086671,
+    "observed_restoration": 0.00019097008268700443,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S009",
+    "reference": [
+      0.713757,
+      0.208843
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7401508927038476,
+    "observed_restoration": 0.00019287370117402784,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S010",
+    "reference": [
+      0.664099,
+      0.205665
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7635398425908593,
+    "observed_restoration": 0.0001938340080677382,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S011",
+    "reference": [
+      0.6412749999999999,
+      0.20449299999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.0771462296271572,
+    "a00": 0.7734779791818319,
+    "observed_restoration": 0.00019479986811078793,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S012",
+    "reference": [
+      0.730757,
+      0.222045
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.5650312843444458,
+    "observed_restoration": 0.00017718656734389216,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S013",
+    "reference": [
+      0.671221,
+      0.21254499999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6217090004446365,
+    "observed_restoration": 0.00018210446067731868,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S014",
+    "reference": [
+      0.632443,
+      0.208234
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6550475326644787,
+    "observed_restoration": 0.0001849786455507874,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S015",
+    "reference": [
+      0.613929,
+      0.206594
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6700144534314179,
+    "observed_restoration": 0.00018592589632622538,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S016",
+    "reference": [
+      0.7006519999999999,
+      0.215858
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.594401133502216,
+    "observed_restoration": 0.00017199925488052976,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S017",
+    "reference": [
+      0.649212,
+      0.209174
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6408432498242518,
+    "observed_restoration": 0.0001779357726354829,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S018",
+    "reference": [
+      0.6148399999999999,
+      0.206071
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6691963228860479,
+    "observed_restoration": 0.00018088479685549793,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S019",
+    "reference": [
+      0.598221,
+      0.204878
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.682165254458226,
+    "observed_restoration": 0.00018284167242022307,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S020",
+    "reference": [
+      0.763857,
+      0.22939299999999999
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.5305305073589079,
+    "observed_restoration": 0.0001824129129638995,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S021",
+    "reference": [
+      0.694603,
+      0.21642699999999998
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6003598896114027,
+    "observed_restoration": 0.00018623608026112625,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S022",
+    "reference": [
+      0.650829,
+      0.21069
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6396728909051634,
+    "observed_restoration": 0.00018815843379843796,
+    "observed_mismatch": 2.0000000020287556e-06
+  },
+  {
+    "specimen": "S023",
+    "reference": [
+      0.6302249999999999,
+      0.208531
+    ],
+    "snapshot_gate": true,
+    "M_pre": 1.237520100846851,
+    "a00": 0.6569534584036796,
+    "observed_restoration": 0.00018908969621166114,
+    "observed_mismatch": 2.0000000020287556e-06
+  }
+]

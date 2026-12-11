@@ -1,0 +1,25 @@
+{
+  "cert": 19999,
+  "ret": 19999,
+  "cov": 19999,
+  "joint": 19999,
+  "excl": 0,
+  "sig_ok": 19961,
+  "tau_ok": 19998,
+  "m_ok": 20000,
+  "t_ok": 19975,
+  "all_calibration_ok": 19934,
+  "event_implication_failures": 0,
+  "noise_event_count": 19506,
+  "trials": 20000,
+  "devices": 100,
+  "mismatch_readings": 0,
+  "step_readings": 820,
+  "blank_readings": 900,
+  "timing_readings": 50,
+  "R_over_oracle_range": [
+    1.2234042553191489,
+    1.328729281767956
+  ],
+  "median_R_over_oracle": 1.256024945680118
+}

@@ -1,0 +1,141 @@
+{
+  "seed": 2026120501,
+  "devices": 100,
+  "calibrations_per_device": 200,
+  "configurations": [
+    {
+      "nread": 1,
+      "nblank": 30,
+      "declared": false
+    },
+    {
+      "nread": 1,
+      "nblank": 300,
+      "declared": false
+    },
+    {
+      "nread": 10000,
+      "nblank": 30,
+      "declared": false
+    },
+    {
+      "nread": 10000,
+      "nblank": 300,
+      "declared": false
+    },
+    {
+      "nread": 1000000,
+      "nblank": 30,
+      "declared": false
+    },
+    {
+      "nread": 1000000,
+      "nblank": 300,
+      "declared": false
+    },
+    {
+      "nread": 0,
+      "nblank": 30,
+      "declared": true
+    },
+    {
+      "nread": 0,
+      "nblank": 300,
+      "declared": true
+    }
+  ],
+  "hidden_ranges": {
+    "alpha": [
+      0.58,
+      0.82
+    ],
+    "sigma": [
+      5e-05,
+      0.0002
+    ],
+    "tau": [
+      2e-07,
+      1e-06
+    ],
+    "mismatch": [
+      2e-08,
+      1e-07
+    ],
+    "jitter": [
+      2e-08,
+      2e-07
+    ],
+    "step_amplitude": [
+      0.00198,
+      0.00202
+    ]
+  },
+  "prior": [
+    0.55,
+    0.85
+  ],
+  "target_width": 0.1,
+  "risk_total": 0.05,
+  "risk_observations": 0.04,
+  "risk_calibration": {
+    "sigma": 0.0025,
+    "tau": 0.0025,
+    "mismatch": 0.0025,
+    "timing": 0.0025
+  },
+  "step_repetitions": 20,
+  "step_readout_model": "Each response is differenced against an independently converted initial equilibrium reading; difference variance 2*sigma^2/N_STEP and shared-baseline correlation are included.",
+  "step_times": [
+    2e-08,
+    2.387553283428872e-08,
+    2.8502053406059988e-08,
+    3.4025085597051785e-08,
+    4.06183524180947e-08,
+    4.848924034164662e-08,
+    5.788532249433504e-08,
+    6.910214589184438e-08,
+    8.249252765802697e-08,
+    9.847765263413484e-08,
+    1.1756032144549825e-07,
+    1.4034076573407676e-07,
+    1.6753552801365852e-07,
+    2.0000000000000002e-07,
+    2.387553283428872e-07,
+    2.850205340605999e-07,
+    3.402508559705179e-07,
+    4.06183524180947e-07,
+    4.848924034164662e-07,
+    5.788532249433505e-07,
+    6.910214589184437e-07,
+    8.249252765802697e-07,
+    9.847765263413484e-07,
+    1.1756032144549825e-06,
+    1.4034076573407676e-06,
+    1.675355280136585e-06,
+    2.0000000000000003e-06,
+    2.3875532834288717e-06,
+    2.850205340605999e-06,
+    3.402508559705179e-06,
+    4.061835241809478e-06,
+    4.848924034164662e-06,
+    5.788532249433504e-06,
+    6.910214589184437e-06,
+    8.249252765802697e-06,
+    9.847765263413484e-06,
+    1.1756032144549825e-05,
+    1.4034076573407676e-05,
+    1.675355280136585e-05,
+    2e-05
+  ],
+  "step_amplitude_upper": 0.00202,
+  "mismatch_resets": 20,
+  "timing_samples": 50,
+  "clock_resolution": 1e-09,
+  "held_level_error": 0.0,
+  "measurement_model": "Independent analog conversions of stable held levels; no shared digitization error. Timing shifts common to repetitions at each time. Gaussian observation means are sampled exactly.",
+  "source_sha256": {
+    "code/experiments/42_observed_calibration.py": "4ff5a3e481123ac7d2e6f8d696522d4c1af52a53225b592123917e8aaea74ca1",
+    "code/solver/finite_calibration.py": "f383fd63ce8f2e7cfb557ef9ca9ea3f94d7f9ac08cf60cd5778b9fc8d68ee694",
+    "code/solver/guaranteed_return.py": "8788a78b1c4a079ace10b39cad0f1bc9e8e630303f1f842a0dd81f460cf13e68"
+  }
+}

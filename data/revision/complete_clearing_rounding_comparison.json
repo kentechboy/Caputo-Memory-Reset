@@ -1,0 +1,19 @@
+{
+  "summary_fields_unchanged": {
+    "design_summary": true,
+    "trials": true,
+    "returned": true,
+    "joint_success": true,
+    "exclusions": true
+  },
+  "point_choices_unchanged": {
+    "feasible": true,
+    "R_suff": true,
+    "lag": true,
+    "radius": true,
+    "sensor_time": true
+  },
+  "all_960_point_channel_rows_checked": 960,
+  "before_largest_sampled_response_fraction": 0.2217511068897239,
+  "after_largest_sampled_response_fraction": 0.22175110688950406
+}

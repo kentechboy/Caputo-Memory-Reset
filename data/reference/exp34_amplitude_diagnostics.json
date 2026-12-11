@@ -1,0 +1,32 @@
+{
+  "scope": "Nominal returned stress trials only; retrospective diagnostic with assigned orders.",
+  "groups": {
+    "all": {
+      "returned": 191522,
+      "adjustable_amplitude_holds": 137071,
+      "physical_amplitude_holds": 3996
+    },
+    "complete": {
+      "returned": 47745,
+      "adjustable_amplitude_holds": 34329,
+      "physical_amplitude_holds": 1998
+    },
+    "uniform95": {
+      "returned": 47987,
+      "adjustable_amplitude_holds": 34629,
+      "physical_amplitude_holds": 0
+    },
+    "slow95": {
+      "returned": 47772,
+      "adjustable_amplitude_holds": 33487,
+      "physical_amplitude_holds": 1998
+    },
+    "fast95": {
+      "returned": 48018,
+      "adjustable_amplitude_holds": 34626,
+      "physical_amplitude_holds": 0
+    }
+  },
+  "used_for_selection": false,
+  "interpretation": "An existential power amplitude is weaker than a bound relative to the particular physical leading coefficient. Neither diagnostic supplies independent calibration."
+}

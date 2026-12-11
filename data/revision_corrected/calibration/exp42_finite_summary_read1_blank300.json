@@ -1,0 +1,22 @@
+{
+  "cert": 0,
+  "ret": 0,
+  "cov": 0,
+  "joint": 0,
+  "excl": 0,
+  "sig_ok": 19954,
+  "tau_ok": 19991,
+  "m_ok": 20000,
+  "t_ok": 19966,
+  "all_calibration_ok": 19911,
+  "event_implication_failures": 0,
+  "noise_event_count": 0,
+  "trials": 20000,
+  "devices": 100,
+  "mismatch_readings": 40,
+  "step_readings": 820,
+  "blank_readings": 900,
+  "timing_readings": 50,
+  "R_over_oracle_range": null,
+  "median_R_over_oracle": null
+}

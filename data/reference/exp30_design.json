@@ -1,0 +1,86 @@
+{
+  "seed": 20261006,
+  "orders": [
+    0.4,
+    0.55,
+    0.7,
+    0.85,
+    0.95
+  ],
+  "sensor_times": [
+    1e-06,
+    0.0001,
+    0.01
+  ],
+  "profiles": [
+    "complete",
+    "uniform95",
+    "uniform50",
+    "slow95",
+    "fast95",
+    "none"
+  ],
+  "bands": {
+    "broad": [
+      1e-06,
+      1000000.0
+    ],
+    "narrow": [
+      0.0001,
+      10000.0
+    ]
+  },
+  "modes": 128,
+  "acquisition_dt": 0.0001,
+  "prehistory": 1.0,
+  "horizon": 0.125,
+  "lags": [
+    0.0001,
+    0.0002,
+    0.0004,
+    0.0008,
+    0.0016,
+    0.0032,
+    0.0064,
+    0.0128,
+    0.0256
+  ],
+  "repetitions": 16,
+  "draws": 1000,
+  "channels": [
+    1.0,
+    0.7,
+    -0.4
+  ],
+  "sigma": [
+    1e-05,
+    0.0001,
+    0.0005
+  ],
+  "state_offsets": [
+    -0.002,
+    0.0,
+    0.002
+  ],
+  "trigger_offsets": [
+    0.0,
+    2.5e-05,
+    5e-05
+  ],
+  "slope_spread": 0.04,
+  "interval_max_width": 0.2,
+  "relative_scaling_allowance": 0.03,
+  "absolute_error_score": 0.05,
+  "eta": 0.05,
+  "reasons": {
+    "sensor_floor": "20 sensor time constants limits leading-power attenuation to 5 percent.",
+    "band_floor": "100 inverse maximum rates separates finite-mode initial differentiability.",
+    "band_ceiling": "4h*rmin <= 1e-5 stays below slow-rate saturation.",
+    "clearing": "At least 90 percent of every mode must be declared cleared.",
+    "monitoring": "A prospective eighth of the prehistory duration, never selected using the true order.",
+    "split": "Eight repetitions select the lag; eight independent repetitions assess all estimators.",
+    "draws": "1000 draws give worst-case binomial standard error below 0.016.",
+    "allowance": "Declared 3 percent relative power deviation gives a conditional, not output-certified interval.",
+    "restoration": "A bounded 0.2 percent full-scale restoration perturbation and half-sample trigger uncertainty."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "date": "2026-10-05",
+  "kind": "Same-information revision comparison with unchanged design and thresholds",
+  "same_latent_responses_seeded_noise_and_split": true,
+  "stored_baseline_and_full_screen_exactly_reproduced": true,
+  "observations_per_attempt": 1008,
+  "results": {
+    "resolution_only": {
+      "attempts": 1080000,
+      "accepted": 1046375,
+      "successes": 224734,
+      "acceptance": 0.9688657407407407,
+      "success": 0.20808703703703704,
+      "false_returns": 0.7607787037037037,
+      "median": 0.23453718490096964,
+      "q90": 0.8444312199399195
+    },
+    "resolution_prior_filter": {
+      "attempts": 1080000,
+      "accepted": 455926,
+      "successes": 186274,
+      "acceptance": 0.4221537037037037,
+      "success": 0.17247592592592592,
+      "false_returns": 0.24967777777777778,
+      "median": 0.06952316552832144,
+      "q90": 0.3757900534297817
+    },
+    "first_resolved_in_prior": {
+      "attempts": 1080000,
+      "accepted": 721276,
+      "successes": 203655,
+      "acceptance": 0.6678481481481482,
+      "success": 0.18856944444444446,
+      "false_returns": 0.4792787037037037,
+      "median": 0.15849947714720153,
+      "q90": 0.39041028994891214
+    },
+    "calibrated_first_resolved": {
+      "attempts": 1080000,
+      "accepted": 458068,
+      "successes": 387952,
+      "acceptance": 0.42413703703703703,
+      "success": 0.3592148148148148,
+      "false_returns": 0.06492222222222223,
+      "median": 0.029907034953929018,
+      "q90": 0.058499105302684304
+    },
+    "calibrated_first_with_interval": {
+      "attempts": 1080000,
+      "accepted": 341667,
+      "successes": 303572,
+      "acceptance": 0.31635833333333335,
+      "success": 0.28108518518518516,
+      "false_returns": 0.03527314814814815,
+      "median": 0.02997368742787565,
+      "q90": 0.05169462541966512
+    },
+    "full_screen": {
+      "attempts": 1080000,
+      "accepted": 371415,
+      "successes": 324187,
+      "acceptance": 0.3439027777777778,
+      "success": 0.30017314814814816,
+      "false_returns": 0.04372962962962963,
+      "median": 0.028004104027099186,
+      "q90": 0.053060595863097505
+    }
+  },
+  "caution": "All grid rates are descriptive. Calibrated baseline enforces time scales, clearing, resolution and prior; it does not supply a deterministic response certificate. No thresholds were optimized using the true order.",
+  "eligible_results": {
+    "resolution_only": {
+      "attempts": 480000,
+      "accepted": 475674,
+      "successes": 151895,
+      "acceptance": 0.9909875,
+      "success": 0.31644791666666666,
+      "false_returns": 0.6745395833333333
+    },
+    "resolution_prior_filter": {
+      "attempts": 480000,
+      "accepted": 336566,
+      "successes": 140580,
+      "acceptance": 0.7011791666666667,
+      "success": 0.292875,
+      "false_returns": 0.4083041666666667
+    },
+    "first_resolved_in_prior": {
+      "attempts": 480000,
+      "accepted": 429004,
+      "successes": 159601,
+      "acceptance": 0.8937583333333333,
+      "success": 0.3325020833333333,
+      "false_returns": 0.56125625
+    },
+    "calibrated_first_resolved": {
+      "attempts": 480000,
+      "accepted": 458068,
+      "successes": 387952,
+      "acceptance": 0.9543083333333333,
+      "success": 0.8082333333333334,
+      "false_returns": 0.146075
+    },
+    "calibrated_first_with_interval": {
+      "attempts": 480000,
+      "accepted": 341667,
+      "successes": 303572,
+      "acceptance": 0.71180625,
+      "success": 0.6324416666666667,
+      "false_returns": 0.07936458333333334
+    },
+    "full_screen": {
+      "attempts": 480000,
+      "accepted": 371415,
+      "successes": 324187,
+      "acceptance": 0.77378125,
+      "success": 0.6753895833333333,
+      "false_returns": 0.09839166666666667
+    }
+  },
+  "rejection_counts": {
+    "resolution_only": {
+      "Predeclared ineligible": 0,
+      "Unresolved displacement": 27196,
+      "Quotient or prior": 0,
+      "Slope disagreement": 0,
+      "Selection interval": 0,
+      "Evaluation rejected": 6429,
+      "Accurate return": 224734,
+      "Inaccurate return": 821641
+    },
+    "resolution_prior_filter": {
+      "Predeclared ineligible": 0,
+      "Unresolved displacement": 27196,
+      "Quotient or prior": 0,
+      "Slope disagreement": 0,
+      "Selection interval": 0,
+      "Evaluation rejected": 596878,
+      "Accurate return": 186274,
+      "Inaccurate return": 269652
+    },
+    "first_resolved_in_prior": {
+      "Predeclared ineligible": 0,
+      "Unresolved displacement": 27196,
+      "Quotient or prior": 233085,
+      "Slope disagreement": 0,
+      "Selection interval": 0,
+      "Evaluation rejected": 98443,
+      "Accurate return": 203655,
+      "Inaccurate return": 517621
+    },
+    "calibrated_first_resolved": {
+      "Predeclared ineligible": 600000,
+      "Unresolved displacement": 1796,
+      "Quotient or prior": 4362,
+      "Slope disagreement": 0,
+      "Selection interval": 0,
+      "Evaluation rejected": 15774,
+      "Accurate return": 387952,
+      "Inaccurate return": 70116
+    },
+    "calibrated_first_with_interval": {
+      "Predeclared ineligible": 600000,
+      "Unresolved displacement": 1796,
+      "Quotient or prior": 4362,
+      "Slope disagreement": 0,
+      "Selection interval": 0,
+      "Evaluation rejected": 132175,
+      "Accurate return": 303572,
+      "Inaccurate return": 38095
+    },
+    "full_screen": {
+      "Predeclared ineligible": 600000,
+      "Unresolved displacement": 1796,
+      "Quotient or prior": 53089,
+      "Slope disagreement": 14737,
+      "Selection interval": 24941,
+      "Evaluation rejected": 14022,
+      "Accurate return": 324187,
+      "Inaccurate return": 47228
+    }
+  },
+  "paired_success_differences": [
+    {
+      "comparison": "full_screen minus calibrated_first_resolved",
+      "subset": "all",
+      "difference": -0.05904166666666667,
+      "mc_standard_error": 0.0001829061908952485,
+      "low": -0.05940015621337076,
+      "high": -0.058683177119962585,
+      "clusters_per_stratum": 1000,
+      "strata": 360
+    },
+    {
+      "comparison": "full_screen minus calibrated_first_resolved",
+      "subset": "eligible",
+      "difference": -0.13284375,
+      "mc_standard_error": 0.0004115389295143091,
+      "low": -0.1336503514800842,
+      "high": -0.13203714851991583,
+      "clusters_per_stratum": 1000,
+      "strata": 160
+    },
+    {
+      "comparison": "full_screen minus calibrated_first_with_interval",
+      "subset": "all",
+      "difference": 0.019087962962962963,
+      "mc_standard_error": 0.0001396266045411532,
+      "low": 0.018814299846778692,
+      "high": 0.019361626079147234,
+      "clusters_per_stratum": 1000,
+      "strata": 360
+    },
+    {
+      "comparison": "full_screen minus calibrated_first_with_interval",
+      "subset": "eligible",
+      "difference": 0.04294791666666666,
+      "mc_standard_error": 0.0003141598602175947,
+      "low": 0.042332174655252054,
+      "high": 0.04356365867808127,
+      "clusters_per_stratum": 1000,
+      "strata": 160
+    }
+  ],
+  "reason_names": [
+    "Predeclared ineligible",
+    "Unresolved displacement",
+    "Quotient or prior",
+    "Slope disagreement",
+    "Selection interval",
+    "Evaluation rejected",
+    "Accurate return",
+    "Inaccurate return"
+  ],
+  "uncertainty": "Paired fixed-grid Monte Carlo intervals; strata are case/jitter and draw clusters share all three noise levels. They are not population-effect confidence intervals."
+}

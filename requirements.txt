@@ -1,0 +1,8 @@
+# Verified with Python 3.12.16.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.1.2
+pymittagleffler==0.3.0
+pytest==9.2.0
+mpmath==1.4.1

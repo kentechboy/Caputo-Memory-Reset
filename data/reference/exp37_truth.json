@@ -1,0 +1,338 @@
+[
+  {
+    "specimen": "S000",
+    "alpha": 0.55,
+    "strength": 1.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.1,
+      "nu": 0.2,
+      "b": 0.1,
+      "lam": 0.15,
+      "g": 0.1
+    }
+  },
+  {
+    "specimen": "S001",
+    "alpha": 0.7,
+    "strength": 1.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.1,
+      "nu": 0.2,
+      "b": 0.1,
+      "lam": 0.15,
+      "g": 0.1
+    }
+  },
+  {
+    "specimen": "S002",
+    "alpha": 0.8,
+    "strength": 1.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.1,
+      "nu": 0.2,
+      "b": 0.1,
+      "lam": 0.15,
+      "g": 0.1
+    }
+  },
+  {
+    "specimen": "S003",
+    "alpha": 0.85,
+    "strength": 1.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.1,
+      "nu": 0.2,
+      "b": 0.1,
+      "lam": 0.15,
+      "g": 0.1
+    }
+  },
+  {
+    "specimen": "S004",
+    "alpha": 0.55,
+    "strength": 1.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.12,
+      "nu": 0.25,
+      "b": 0.08,
+      "lam": 0.18,
+      "g": 0.08
+    }
+  },
+  {
+    "specimen": "S005",
+    "alpha": 0.7,
+    "strength": 1.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.12,
+      "nu": 0.25,
+      "b": 0.08,
+      "lam": 0.18,
+      "g": 0.08
+    }
+  },
+  {
+    "specimen": "S006",
+    "alpha": 0.8,
+    "strength": 1.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.12,
+      "nu": 0.25,
+      "b": 0.08,
+      "lam": 0.18,
+      "g": 0.08
+    }
+  },
+  {
+    "specimen": "S007",
+    "alpha": 0.85,
+    "strength": 1.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.12,
+      "nu": 0.25,
+      "b": 0.08,
+      "lam": 0.18,
+      "g": 0.08
+    }
+  },
+  {
+    "specimen": "S008",
+    "alpha": 0.55,
+    "strength": 1.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.08,
+      "nu": 0.15,
+      "b": 0.12,
+      "lam": 0.12,
+      "g": 0.12
+    }
+  },
+  {
+    "specimen": "S009",
+    "alpha": 0.7,
+    "strength": 1.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.08,
+      "nu": 0.15,
+      "b": 0.12,
+      "lam": 0.12,
+      "g": 0.12
+    }
+  },
+  {
+    "specimen": "S010",
+    "alpha": 0.8,
+    "strength": 1.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.08,
+      "nu": 0.15,
+      "b": 0.12,
+      "lam": 0.12,
+      "g": 0.12
+    }
+  },
+  {
+    "specimen": "S011",
+    "alpha": 0.85,
+    "strength": 1.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.08,
+      "nu": 0.15,
+      "b": 0.12,
+      "lam": 0.12,
+      "g": 0.12
+    }
+  },
+  {
+    "specimen": "S012",
+    "alpha": 0.55,
+    "strength": 2.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.2,
+      "nu": 0.4,
+      "b": 0.2,
+      "lam": 0.3,
+      "g": 0.2
+    }
+  },
+  {
+    "specimen": "S013",
+    "alpha": 0.7,
+    "strength": 2.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.2,
+      "nu": 0.4,
+      "b": 0.2,
+      "lam": 0.3,
+      "g": 0.2
+    }
+  },
+  {
+    "specimen": "S014",
+    "alpha": 0.8,
+    "strength": 2.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.2,
+      "nu": 0.4,
+      "b": 0.2,
+      "lam": 0.3,
+      "g": 0.2
+    }
+  },
+  {
+    "specimen": "S015",
+    "alpha": 0.85,
+    "strength": 2.0,
+    "parameter_case": "middle",
+    "actual_parameters": {
+      "U": 0.9199999999999999,
+      "k": 0.2,
+      "nu": 0.4,
+      "b": 0.2,
+      "lam": 0.3,
+      "g": 0.2
+    }
+  },
+  {
+    "specimen": "S016",
+    "alpha": 0.55,
+    "strength": 2.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.24,
+      "nu": 0.5,
+      "b": 0.16,
+      "lam": 0.36,
+      "g": 0.16
+    }
+  },
+  {
+    "specimen": "S017",
+    "alpha": 0.7,
+    "strength": 2.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.24,
+      "nu": 0.5,
+      "b": 0.16,
+      "lam": 0.36,
+      "g": 0.16
+    }
+  },
+  {
+    "specimen": "S018",
+    "alpha": 0.8,
+    "strength": 2.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.24,
+      "nu": 0.5,
+      "b": 0.16,
+      "lam": 0.36,
+      "g": 0.16
+    }
+  },
+  {
+    "specimen": "S019",
+    "alpha": 0.85,
+    "strength": 2.0,
+    "parameter_case": "corner_low",
+    "actual_parameters": {
+      "U": 0.9,
+      "k": 0.24,
+      "nu": 0.5,
+      "b": 0.16,
+      "lam": 0.36,
+      "g": 0.16
+    }
+  },
+  {
+    "specimen": "S020",
+    "alpha": 0.55,
+    "strength": 2.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.16,
+      "nu": 0.3,
+      "b": 0.24,
+      "lam": 0.24,
+      "g": 0.24
+    }
+  },
+  {
+    "specimen": "S021",
+    "alpha": 0.7,
+    "strength": 2.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.16,
+      "nu": 0.3,
+      "b": 0.24,
+      "lam": 0.24,
+      "g": 0.24
+    }
+  },
+  {
+    "specimen": "S022",
+    "alpha": 0.8,
+    "strength": 2.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.16,
+      "nu": 0.3,
+      "b": 0.24,
+      "lam": 0.24,
+      "g": 0.24
+    }
+  },
+  {
+    "specimen": "S023",
+    "alpha": 0.85,
+    "strength": 2.0,
+    "parameter_case": "corner_high",
+    "actual_parameters": {
+      "U": 0.94,
+      "k": 0.16,
+      "nu": 0.3,
+      "b": 0.24,
+      "lam": 0.24,
+      "g": 0.24
+    }
+  }
+]

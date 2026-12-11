@@ -1,0 +1,64 @@
+{
+  "design_summary": [
+    {
+      "model": "vdp",
+      "alpha": 0.85,
+      "u0": 0.0,
+      "feasible_points": 60,
+      "total_points": 60,
+      "median_R": 268.5,
+      "max_R": 5089
+    },
+    {
+      "model": "vdp",
+      "alpha": 0.9,
+      "u0": 0.0,
+      "feasible_points": 60,
+      "total_points": 60,
+      "median_R": 313.0,
+      "max_R": 4835
+    },
+    {
+      "model": "chen",
+      "alpha": 0.85,
+      "u0": 0.0,
+      "feasible_points": 45,
+      "total_points": 60,
+      "median_R": 5184624.0,
+      "max_R": 4741801051
+    },
+    {
+      "model": "chen",
+      "alpha": 0.85,
+      "u0": 1.0,
+      "feasible_points": 60,
+      "total_points": 60,
+      "median_R": 346.5,
+      "max_R": 458
+    },
+    {
+      "model": "chen",
+      "alpha": 0.9,
+      "u0": 0.0,
+      "feasible_points": 36,
+      "total_points": 60,
+      "median_R": 3654539.5,
+      "max_R": 554757262
+    },
+    {
+      "model": "chen",
+      "alpha": 0.9,
+      "u0": 1.0,
+      "feasible_points": 60,
+      "total_points": 60,
+      "median_R": 349.0,
+      "max_R": 509
+    }
+  ],
+  "trials": 63000,
+  "returned": 63000,
+  "joint_success": 63000,
+  "exclusions": 0,
+  "largest_realized_fraction": 0.22175110688950406,
+  "elapsed_seconds": 45.28824496269226
+}

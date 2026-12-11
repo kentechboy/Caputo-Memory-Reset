@@ -1,0 +1,35 @@
+{
+  "protocol_sha256": "8c2e3131b8fa33eb6d6c9a75c3f7c13f8710ebb0c6f6cd9a41131f3996a0db58",
+  "specimens": 24,
+  "evolved_prehistories": 120,
+  "branch_designs": 96,
+  "certified_designs": 24,
+  "by_branch": {
+    "partial_continuous": 12,
+    "partial_prepared": 12,
+    "poor_clearing_prepared": 0,
+    "uncleared_continuous": 0
+  },
+  "sufficient_budget_trials": 36000,
+  "sufficient_budget_returns": 36000,
+  "sufficient_budget_joint_successes": 36000,
+  "noise_event_count": 34273,
+  "on_event_failures": 0,
+  "response_bound_failures": 0,
+  "calibration_violations": 0,
+  "prehistory_domain_violations": 0,
+  "register_bound_violations": 0,
+  "certified_post_domain_violations": 0,
+  "maximum_state_jump": 0.0,
+  "maximum_continuous_sensor_jump": 0.0,
+  "unsplit_continuation_difference": 3.9584651112534175e-09,
+  "elapsed_seconds": 101.34743987489492,
+  "limits": [
+    "Computational finite-mode implementation; no physical erasure or hardware validation.",
+    "Full-state and sensor telemetry is additional calibration information, separate from noisy acquisition.",
+    "Five deterministic prehistory preparations are reused cyclically; no claim of R separately simulated trajectories.",
+    "Noise means are sampled exactly at variance sigma^2/R under the Gaussian model.",
+    "Sensor preparation changes q but not x; its finer resolution is an explicit additional programmed operation.",
+    "Numerical refinement is not a rigorous floating-point trajectory enclosure."
+  ]
+}

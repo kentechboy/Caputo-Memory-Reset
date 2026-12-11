@@ -1,0 +1,410 @@
+{
+  "groups": {
+    "all": {
+      "projection": {
+        "attempts": 1080000,
+        "accepted": 371415,
+        "acceptance": 0.3439027777777778,
+        "successes": 324187,
+        "success": 0.30017314814814816,
+        "false_returns": 0.04372962962962963,
+        "median": 0.028004115819931008,
+        "q90": 0.05306059360504148
+      },
+      "norm": {
+        "attempts": 1080000,
+        "accepted": 371358,
+        "acceptance": 0.34385,
+        "successes": 324289,
+        "success": 0.3002675925925926,
+        "false_returns": 0.04358240740740741,
+        "median": 0.027977713942527793,
+        "q90": 0.053015828132629346
+      },
+      "regression": {
+        "attempts": 1080000,
+        "accepted": 375012,
+        "acceptance": 0.34723333333333334,
+        "successes": 313560,
+        "success": 0.29033333333333333,
+        "false_returns": 0.0569,
+        "median": 0.03545247912406918,
+        "q90": 0.05622364878654478
+      },
+      "cross": {
+        "attempts": 1080000,
+        "accepted": 369531,
+        "acceptance": 0.34215833333333334,
+        "successes": 324580,
+        "success": 0.30053703703703705,
+        "false_returns": 0.041621296296296295,
+        "median": 0.027833509445190474,
+        "q90": 0.05252093672752378
+      },
+      "resolution_only": {
+        "attempts": 1080000,
+        "accepted": 1046375,
+        "acceptance": 0.9688657407407407,
+        "successes": 224734,
+        "success": 0.20808703703703704,
+        "false_returns": 0.7607787037037037,
+        "median": 0.23453719615936275,
+        "q90": 0.8444312000274657
+      }
+    },
+    "near_complete": {
+      "projection": {
+        "attempts": 720000,
+        "accepted": 371415,
+        "acceptance": 0.5158541666666666,
+        "successes": 324187,
+        "success": 0.4502597222222222,
+        "false_returns": 0.06559444444444444,
+        "median": 0.028004115819931008,
+        "q90": 0.05306059360504148
+      },
+      "norm": {
+        "attempts": 720000,
+        "accepted": 371358,
+        "acceptance": 0.515775,
+        "successes": 324289,
+        "success": 0.45040138888888887,
+        "false_returns": 0.0653736111111111,
+        "median": 0.027977713942527793,
+        "q90": 0.053015828132629346
+      },
+      "regression": {
+        "attempts": 720000,
+        "accepted": 375012,
+        "acceptance": 0.52085,
+        "successes": 313560,
+        "success": 0.4355,
+        "false_returns": 0.08535,
+        "median": 0.03545247912406918,
+        "q90": 0.05622364878654478
+      },
+      "cross": {
+        "attempts": 720000,
+        "accepted": 369531,
+        "acceptance": 0.5132375,
+        "successes": 324580,
+        "success": 0.45080555555555557,
+        "false_returns": 0.06243194444444444,
+        "median": 0.027833509445190474,
+        "q90": 0.05252093672752378
+      },
+      "resolution_only": {
+        "attempts": 720000,
+        "accepted": 715674,
+        "acceptance": 0.9939916666666667,
+        "successes": 159510,
+        "success": 0.22154166666666666,
+        "false_returns": 0.77245,
+        "median": 0.24078306555747986,
+        "q90": 0.8787043476104739
+      }
+    },
+    "broad_fast_nominal": {
+      "projection": {
+        "attempts": 120000,
+        "accepted": 113387,
+        "acceptance": 0.9448916666666667,
+        "successes": 107360,
+        "success": 0.8946666666666667,
+        "false_returns": 0.050225,
+        "median": 0.02106620073318477,
+        "q90": 0.04224574565887447
+      },
+      "norm": {
+        "attempts": 120000,
+        "accepted": 113346,
+        "acceptance": 0.94455,
+        "successes": 107395,
+        "success": 0.8949583333333333,
+        "false_returns": 0.049591666666666666,
+        "median": 0.02103013694286343,
+        "q90": 0.042108693718910184
+      },
+      "regression": {
+        "attempts": 120000,
+        "accepted": 114577,
+        "acceptance": 0.9548083333333334,
+        "successes": 106182,
+        "success": 0.88485,
+        "false_returns": 0.06995833333333333,
+        "median": 0.02457979917526243,
+        "q90": 0.04662131786346438
+      },
+      "cross": {
+        "attempts": 120000,
+        "accepted": 113279,
+        "acceptance": 0.9439916666666667,
+        "successes": 107497,
+        "success": 0.8958083333333333,
+        "false_returns": 0.048183333333333335,
+        "median": 0.020971369743347124,
+        "q90": 0.04183039665222163
+      },
+      "resolution_only": {
+        "attempts": 120000,
+        "accepted": 120000,
+        "acceptance": 1.0,
+        "successes": 68765,
+        "success": 0.5730416666666667,
+        "false_returns": 0.42695833333333333,
+        "median": 0.03863417506217953,
+        "q90": 0.5898952007293701
+      }
+    },
+    "broad_fast_jitter": {
+      "projection": {
+        "attempts": 120000,
+        "accepted": 106846,
+        "acceptance": 0.8903833333333333,
+        "successes": 88336,
+        "success": 0.7361333333333333,
+        "false_returns": 0.15425,
+        "median": 0.024441352486610446,
+        "q90": 0.06519054770469662
+      },
+      "norm": {
+        "attempts": 120000,
+        "accepted": 106833,
+        "acceptance": 0.890275,
+        "successes": 88372,
+        "success": 0.7364333333333334,
+        "false_returns": 0.15384166666666665,
+        "median": 0.02441736459732058,
+        "q90": 0.0651121854782104
+      },
+      "regression": {
+        "attempts": 120000,
+        "accepted": 108205,
+        "acceptance": 0.9017083333333333,
+        "successes": 88509,
+        "success": 0.737575,
+        "false_returns": 0.16413333333333333,
+        "median": 0.027807199954986594,
+        "q90": 0.06265598535537717
+      },
+      "cross": {
+        "attempts": 120000,
+        "accepted": 105247,
+        "acceptance": 0.8770583333333334,
+        "successes": 87899,
+        "success": 0.7324916666666667,
+        "false_returns": 0.14456666666666668,
+        "median": 0.024276268482208208,
+        "q90": 0.06251502513885501
+      },
+      "resolution_only": {
+        "attempts": 120000,
+        "accepted": 117921,
+        "acceptance": 0.982675,
+        "successes": 27374,
+        "success": 0.22811666666666666,
+        "false_returns": 0.7545583333333333,
+        "median": 0.1384489297866821,
+        "q90": 0.552198839187622
+      }
+    },
+    "narrow_fast_nominal": {
+      "projection": {
+        "attempts": 120000,
+        "accepted": 78135,
+        "acceptance": 0.651125,
+        "successes": 66213,
+        "success": 0.551775,
+        "false_returns": 0.09935,
+        "median": 0.0325515031814575,
+        "q90": 0.052605106830596916
+      },
+      "norm": {
+        "attempts": 120000,
+        "accepted": 78135,
+        "acceptance": 0.651125,
+        "successes": 66241,
+        "success": 0.5520083333333333,
+        "false_returns": 0.09911666666666667,
+        "median": 0.03254166841506956,
+        "q90": 0.05259742736816402
+      },
+      "regression": {
+        "attempts": 120000,
+        "accepted": 78135,
+        "acceptance": 0.651125,
+        "successes": 61067,
+        "success": 0.5088916666666666,
+        "false_returns": 0.14223333333333332,
+        "median": 0.04368721246719365,
+        "q90": 0.05665003061294552
+      },
+      "cross": {
+        "attempts": 120000,
+        "accepted": 78135,
+        "acceptance": 0.651125,
+        "successes": 66273,
+        "success": 0.552275,
+        "false_returns": 0.09885,
+        "median": 0.03252730369567869,
+        "q90": 0.05256974697113033
+      },
+      "resolution_only": {
+        "attempts": 120000,
+        "accepted": 120000,
+        "acceptance": 1.0,
+        "successes": 33648,
+        "success": 0.2804,
+        "false_returns": 0.7196,
+        "median": 0.1302414834499359,
+        "q90": 0.860488412380464
+      }
+    },
+    "narrow_fast_jitter": {
+      "projection": {
+        "attempts": 120000,
+        "accepted": 73047,
+        "acceptance": 0.608725,
+        "successes": 62278,
+        "success": 0.5189833333333334,
+        "false_returns": 0.08974166666666666,
+        "median": 0.030727040767669633,
+        "q90": 0.05836944580078121
+      },
+      "norm": {
+        "attempts": 120000,
+        "accepted": 73044,
+        "acceptance": 0.6087,
+        "successes": 62281,
+        "success": 0.5190083333333333,
+        "false_returns": 0.08969166666666667,
+        "median": 0.030718159675598156,
+        "q90": 0.058353728055953936
+      },
+      "regression": {
+        "attempts": 120000,
+        "accepted": 74095,
+        "acceptance": 0.6174583333333333,
+        "successes": 57802,
+        "success": 0.48168333333333335,
+        "false_returns": 0.135775,
+        "median": 0.042338776588439986,
+        "q90": 0.05996445655822751
+      },
+      "cross": {
+        "attempts": 120000,
+        "accepted": 72870,
+        "acceptance": 0.60725,
+        "successes": 62911,
+        "success": 0.5242583333333334,
+        "false_returns": 0.08299166666666667,
+        "median": 0.030492806434631314,
+        "q90": 0.05697579622268681
+      },
+      "resolution_only": {
+        "attempts": 120000,
+        "accepted": 117753,
+        "acceptance": 0.981275,
+        "successes": 22108,
+        "success": 0.18423333333333333,
+        "false_returns": 0.7970416666666666,
+        "median": 0.21600432395935054,
+        "q90": 0.8259573474526405
+      }
+    },
+    "slow": {
+      "projection": {
+        "attempts": 240000,
+        "accepted": 0,
+        "acceptance": 0.0,
+        "successes": 0,
+        "success": 0.0,
+        "false_returns": 0.0,
+        "median": null,
+        "q90": null
+      },
+      "norm": {
+        "attempts": 240000,
+        "accepted": 0,
+        "acceptance": 0.0,
+        "successes": 0,
+        "success": 0.0,
+        "false_returns": 0.0,
+        "median": null,
+        "q90": null
+      },
+      "regression": {
+        "attempts": 240000,
+        "accepted": 0,
+        "acceptance": 0.0,
+        "successes": 0,
+        "success": 0.0,
+        "false_returns": 0.0,
+        "median": null,
+        "q90": null
+      },
+      "cross": {
+        "attempts": 240000,
+        "accepted": 0,
+        "acceptance": 0.0,
+        "successes": 0,
+        "success": 0.0,
+        "false_returns": 0.0,
+        "median": null,
+        "q90": null
+      },
+      "resolution_only": {
+        "attempts": 240000,
+        "accepted": 240000,
+        "acceptance": 1.0,
+        "successes": 7615,
+        "success": 0.03172916666666667,
+        "false_returns": 0.9682708333333333,
+        "median": 0.5603225111961365,
+        "q90": 0.9519250297546387
+      }
+    }
+  },
+  "calibration": {
+    "all": {
+      "accepted": 371415,
+      "coverage": 0.878769031945398,
+      "allowance_holds": 0.6874251174562147,
+      "supported_count": 255320,
+      "supported_exclusions": 0
+    },
+    "broad_fast_nominal": {
+      "accepted": 113387,
+      "coverage": 0.9999647225872454,
+      "allowance_holds": 0.8656900702902449,
+      "supported_count": 98158,
+      "supported_exclusions": 0
+    },
+    "broad_fast_jitter": {
+      "accepted": 106846,
+      "coverage": 0.9213447391572918,
+      "allowance_holds": 0.7658124777717462,
+      "supported_count": 81824,
+      "supported_exclusions": 0
+    },
+    "narrow_fast_nominal": {
+      "accepted": 78135,
+      "coverage": 0.7684008446918794,
+      "allowance_holds": 0.49802265310040317,
+      "supported_count": 38913,
+      "supported_exclusions": 0
+    },
+    "narrow_fast_jitter": {
+      "accepted": 73047,
+      "coverage": 0.7464235355319178,
+      "allowance_holds": 0.4986515531096417,
+      "supported_count": 36425,
+      "supported_exclusions": 0
+    }
+  },
+  "max_mode_refinement": 2.0245823268982832e-05,
+  "max_tolerance_refinement": 1.125977601601491e-06,
+  "invalid_classification_changes": 0,
+  "pooling": "Equal counts per declared grid condition; descriptive, not population acceptance probabilities.",
+  "confidence": "Wilson intervals in exp30_method_summary.csv are per-condition; pooled rates do not assert binomial intervals."
+}

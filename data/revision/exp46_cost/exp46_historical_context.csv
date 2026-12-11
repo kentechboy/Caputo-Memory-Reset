@@ -1,0 +1,9 @@
+protocol,trials,selected,blank_scalar_conversions,sensor_step_scalar_conversions,mismatch_scalar_conversions,timing_observations,mismatch_preparation_resets,max_requested_R,scope
+read1_blank30,20000,0,90,820,40,50,20,,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+read1_blank300,20000,0,900,820,40,50,20,,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+read10000_blank30,20000,16242,90,820,400000,50,20,1375370780191,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+read10000_blank300,20000,18244,900,820,400000,50,20,672831818230,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+read1000000_blank30,20000,19999,90,820,40000000,50,20,2705,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+read1000000_blank300,20000,20000,900,820,40000000,50,20,1365,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+declared_blank30,20000,20000,90,820,0,50,0,2163,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.
+declared_blank300,20000,19999,900,820,0,50,0,1095,Earlier programmed-state calibration campaign; not the S000 cost experiment. Maximum of saved per-device maxima is valid; no trial quantiles reconstructed.

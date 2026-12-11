@@ -1,0 +1,134 @@
+{
+  "calibration_trials": 1000,
+  "selected_plans": 1000,
+  "no_eligible_lag": 0,
+  "acquisition_cap_refusals": 0,
+  "all_calibration_valid": 995,
+  "selected_R_quantiles": {
+    "min": 567.0,
+    "q25": 668.0,
+    "median": 699.0,
+    "q75": 730.25,
+    "max": 868.0
+  },
+  "maximum_uncapped_requested_R": 868,
+  "known_limit_design": {
+    "chosen": 0,
+    "lag": 0.00032,
+    "radius": 0.12,
+    "horizon": 0.0012804000000000001,
+    "epsilon": 0.026978444629999942,
+    "delta_limit": 1.0864590985485889e-05,
+    "chi2_quantile": 5.731139281939066,
+    "bounds": {
+      "prior": [
+        0.55,
+        0.85
+      ],
+      "M": 1.8993213868994692,
+      "L": 0.7598614230801007,
+      "a0": 1.6986303857300633,
+      "c": 1.0,
+      "radius": 0.12,
+      "horizon": 0.0012804000000000001,
+      "restoration": 0.0002,
+      "M_pre": 1.077146229627157,
+      "retained": 0.0,
+      "sensor_time": 1e-06,
+      "sensor_mismatch": 2.000000003e-06,
+      "rate_min": 0.0001,
+      "rate_max": 100000000.0,
+      "modes": 256
+    },
+    "ball": 0.05507442112445216,
+    "eta": 0.05,
+    "timing_bound": 2e-07
+  },
+  "known_limit_R": 486,
+  "known_limit_status": "selected_plan",
+  "operational_maximum_cost": {
+    "blank_scalar_conversions": 900,
+    "sensor_step_scalar_conversions": 820,
+    "mismatch_scalar_conversions": 0,
+    "timing_observations": 50,
+    "sensor_step_starts": 20,
+    "timing_trigger_events": 50,
+    "mismatch_preparation_resets": 0,
+    "preparation_attempts": 20000,
+    "prehistory_empty_initializations": 20000,
+    "posthistory_memory_clearing_events": 20000,
+    "recreated_prehistory_normalized_time": 4000.0,
+    "preparation_scalar_conversions": 60000,
+    "accepted_acquisitions": 10000,
+    "acquisition_scalar_conversions": 30000,
+    "total_scalar_conversions": 91720
+  },
+  "archived_snapshot_checks": {
+    "source": "data/reference/exp37_calibration_S000.json",
+    "source_sha256": "e604369a1dd207865f004cf5cb18a8ed12c23424b6eefa3bdf40301c22ba3e9f",
+    "decisions": [
+      {
+        "index": 0,
+        "state": [
+          0.773281,
+          0.212782
+        ],
+        "sensor": 0.77328,
+        "certified_state_radius": 7.071067811865476e-07,
+        "certified_sensor_mismatch": 2.0000000000287554e-06,
+        "gate_accept": true
+      },
+      {
+        "index": 1,
+        "state": [
+          0.77345,
+          0.21278999999999998
+        ],
+        "sensor": 0.7734489999999999,
+        "certified_state_radius": 0.0001698963499380467,
+        "certified_sensor_mismatch": 2.0000000000287554e-06,
+        "gate_accept": true
+      },
+      {
+        "index": 2,
+        "state": [
+          0.7731129999999999,
+          0.212775
+        ],
+        "sensor": 0.7731119999999999,
+        "certified_state_radius": 0.00016885287687374418,
+        "certified_sensor_mismatch": 2.0000000000287554e-06,
+        "gate_accept": true
+      },
+      {
+        "index": 3,
+        "state": [
+          0.773289,
+          0.21297
+        ],
+        "sensor": 0.773288,
+        "certified_state_radius": 0.00018887724256260583,
+        "certified_sensor_mismatch": 2.0000000000287554e-06,
+        "gate_accept": true
+      },
+      {
+        "index": 4,
+        "state": [
+          0.773273,
+          0.21259499999999998
+        ],
+        "sensor": 0.773272,
+        "certified_state_radius": 0.00018787815155042373,
+        "certified_sensor_mismatch": 2.0000000000287554e-06,
+        "gate_accept": true
+      }
+    ],
+    "checked": 5,
+    "accepted": 5,
+    "scope": "Five archived readout checks only. No population acceptance probability, new acquisition completion or restoration-time bound is inferred."
+  },
+  "preparation_rejection_probability": "Not bounded; five receipt checks are not a population model.",
+  "preparation_timeout_frequency": "Not simulated or estimated.",
+  "interval_coverage_or_completion": "No acquisition trajectories or intervals generated in this calibration-only study.",
+  "amortization": "No division by future batches: the reported example pays full calibration for one operational run. Reuse requires stationary calibration and separate multi-run risk accounting."
+}

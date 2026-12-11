@@ -1,0 +1,81 @@
+{
+  "seed": 20261005,
+  "units": "dimensionless: t/T, with T=1 and drive U=1",
+  "rate_band": [
+    1e-06,
+    1000000.0
+  ],
+  "window_error_tolerance": 0.03,
+  "equations_and_limits": {
+    "initialized_equation_0_0.0001": 1.734723475976807e-15,
+    "initialized_equation_0_0.01": 3.3306690738754696e-16,
+    "initialized_equation_0_0.1": 1.0547118733938987e-15,
+    "initialized_equation_0.1_0.0001": 1.582067810090848e-15,
+    "initialized_equation_0.1_0.01": 2.7755575615628914e-16,
+    "initialized_equation_0.1_0.1": 9.992007221626409e-16,
+    "initialized_equation_0.5_0.0001": 8.881784197001252e-16,
+    "initialized_equation_0.5_0.01": 1.1102230246251565e-16,
+    "initialized_equation_0.5_0.1": 5.551115123125783e-16,
+    "initialized_equation_1_0.0001": 0.0,
+    "initialized_equation_1_0.01": 0.0,
+    "initialized_equation_1_0.1": 0.0,
+    "fresh_filtered_limit_error": 5.343314457562087e-09,
+    "partial_filtered_limit_error": 0.0017751271049475381,
+    "continuation_limit_error": 2.1640578218296014e-11,
+    "finite_mode_filtered_limit_error": 1.1070505779864348e-05,
+    "finite_mode_direct_limit_error": 1.6598407726831077e-05,
+    "sensor_mismatch_limit_error": 5.825443826434906e-06,
+    "full_reset_exact_power_error": 3.3306690738754696e-16,
+    "sensor_quadrature_change": 9.728329253277934e-15,
+    "independent_sensor_ode_max_error": 6.360190152321366e-14
+  },
+  "analytic_sweep": {
+    "cases": 120,
+    "rows": 57840,
+    "maximum_128_256_estimate_change": 0.00025799935855985723
+  },
+  "observation_windows": {
+    "conditions": 754,
+    "conditions_with_window": 224,
+    "conditions_without_window": 530,
+    "continuum_envelope_conditions_with_window": 28,
+    "largest_256_512_relative_response_change": 4.0504675696904106e-05,
+    "domain": "0 < 2h <= T, with T=1; no observation noise",
+    "tolerance": 0.03
+  },
+  "noise": {
+    "draws_per_condition": 2000,
+    "absolute_sigma": 0.0001,
+    "sensor_tau": 0.0001,
+    "seed": 20261005,
+    "rows": 729
+  },
+  "nonlinear": {
+    "conditions": 24,
+    "rows": 3888,
+    "max_128_256_estimate_change_h_at_least_1e_4": 1.3727932880680527e-05,
+    "maximum_state_change": 1.6559017619321992e-06,
+    "tolerance_refinement_estimate_change_h_at_least_1e_4": 2.047818087325126e-06,
+    "maximum_independent_caputo_difference": 0.00897754911184434,
+    "maximum_product_integration_refinement_change": 2.245387872112925e-05,
+    "maximum_extended_band_caputo_difference": 0.0010432979897098127,
+    "field": "f(x)=1-0.8x-0.2x^3",
+    "prehistory": 1.0,
+    "initial_state": 0.0,
+    "state_continuity_checked": true,
+    "solver": "SciPy BDF with analytic Jacobian",
+    "rtol": 2e-09,
+    "atol": 2e-11
+  },
+  "continued_sensor": {
+    "conditions": 6,
+    "rows": 726,
+    "initial_sensor_state": "Inherited from a complete prehistory; not reinitialized.",
+    "max_tolerance_change_h_at_least_1e_5": 3.3573375073370215e-06,
+    "time_constants": [
+      0.0001,
+      0.01
+    ],
+    "state_and_sensor_continuity_checked": true
+  }
+}

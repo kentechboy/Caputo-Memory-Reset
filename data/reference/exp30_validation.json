@@ -1,0 +1,20 @@
+{
+  "cases": 180,
+  "monte_carlo_conditions": 1080,
+  "draws_per_condition": 1000,
+  "methods": [
+    "projection",
+    "norm",
+    "regression",
+    "cross",
+    "resolution_only"
+  ],
+  "unique_times": 21,
+  "observations_per_trial": 1008,
+  "mean_groups": [
+    8,
+    8
+  ],
+  "selection_has_no_true_order_or_field_access": true,
+  "confidence_interval": "Conditional on independently supplied 3 percent power deviation; not certified by screening."
+}

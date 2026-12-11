@@ -1,0 +1,11 @@
+{
+  "conditions": 754,
+  "conditions_with_any_usable_lag": {
+    "0.01": 99,
+    "0.03": 224,
+    "0.05": 286,
+    "0.1": 389
+  },
+  "domain": "0 < 2h <= T",
+  "fixed_grid": true
+}

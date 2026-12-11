@@ -1,0 +1,569 @@
+{
+  "seed": 2026120503,
+  "draws_per_condition": 500,
+  "sigma": 0.0001,
+  "generating_orders": [
+    0.6037,
+    0.7051,
+    0.7962
+  ],
+  "declared_order_range": [
+    0.55,
+    0.85
+  ],
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "designs": [
+    {
+      "class_": "reference",
+      "R": 190,
+      "R_sufficient": 188,
+      "times": [
+        0.0,
+        0.00128,
+        0.00512
+      ],
+      "prior": [
+        0.55,
+        0.85
+      ],
+      "coefficients": {
+        "U": 0.9199999999999999,
+        "k": 0.1,
+        "nu": 0.2,
+        "b": 0.1,
+        "lam": 0.15,
+        "g": 0.1
+      },
+      "preparation_and_sensor": {
+        "strength": 1.0,
+        "C": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "restoration": 0.0002,
+        "retained": 0.002,
+        "tau": 1e-06,
+        "mismatch": 1e-07,
+        "prior": [
+          0.55,
+          0.85
+        ],
+        "name": "reference"
+      },
+      "allowance": 0.027078813728099803,
+      "readouts": 570
+    },
+    {
+      "class_": "feedback_2x",
+      "R": 11080,
+      "R_sufficient": 11080,
+      "times": [
+        0.0,
+        0.00032,
+        0.00128
+      ],
+      "prior": [
+        0.55,
+        0.85
+      ],
+      "coefficients": {
+        "U": 0.9199999999999999,
+        "k": 0.2,
+        "nu": 0.4,
+        "b": 0.2,
+        "lam": 0.3,
+        "g": 0.2
+      },
+      "preparation_and_sensor": {
+        "strength": 2.0,
+        "C": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "restoration": 0.0002,
+        "retained": 0.002,
+        "tau": 1e-06,
+        "mismatch": 1e-07,
+        "prior": [
+          0.55,
+          0.85
+        ],
+        "name": "feedback_2x"
+      },
+      "allowance": 0.03125755516489887,
+      "readouts": 33240
+    }
+  ],
+  "statistic": "absolute squared whitened displacement residual",
+  "threshold": 5.99146454710798,
+  "degrees_of_freedom": 2,
+  "model_information": "All six coefficients and exact preparation/sensor/memory values supplied; alpha alone unknown.",
+  "numerical_scope": "Confidence sets evaluated through global nonlinear-response splines; all spline interval components resolved. Numerical checks are not interval certification of the nonlinear forward map.",
+  "solver": {
+    "method": "BDF",
+    "modes": 256,
+    "rate_min": 0.0001,
+    "rate_max": 100000000.0,
+    "rtol": 2e-09,
+    "atol": 2e-12,
+    "tight_rtol": 2e-11,
+    "tight_atol": 2e-14
+  },
+  "source_sha256": {
+    "code/experiments/38_parametric_comparison.py": "4fff018c9c65188b20798f482ca759e5a4d83f22407dc7731988dd7d7821e958",
+    "code/experiments/35_guaranteed_coupled.py": "6c9de822a9a56bc2925e49c37f541d5cb72a5ca96975be0e0af23c735a856d5b",
+    "code/experiments/36_remedy_validation.py": "c8f14d1a42326a94609511c78d7fd339b48010c5c11bb3f240187c62ebf52d2a",
+    "code/solver/guaranteed_return.py": "8788a78b1c4a079ace10b39cad0f1bc9e8e630303f1f842a0dd81f460cf13e68",
+    "code/solver/calibrated_window.py": "cb493be194675a86b4743b38a3d15db4d1555a3117446d9a66919bcae8c565f8"
+  },
+  "verification": [
+    {
+      "max_midcell_absolute_response_error": 6.136897830189003e-10,
+      "coarse_grid_step": 0.005,
+      "refined_grid_step": 0.0025,
+      "full_forward_responses": 121,
+      "coefficient_linearization": false,
+      "truth_informed_grid": false,
+      "class_": "reference",
+      "model": "correct",
+      "noise_sd_of_mean": 7.254762501100117e-06,
+      "midcell_error_over_sd": 8.459129887792191e-05
+    },
+    {
+      "max_midcell_absolute_response_error": 6.505535936340845e-10,
+      "coarse_grid_step": 0.005,
+      "refined_grid_step": 0.0025,
+      "full_forward_responses": 121,
+      "coefficient_linearization": false,
+      "truth_informed_grid": false,
+      "class_": "reference",
+      "model": "no_cubic",
+      "noise_sd_of_mean": 7.254762501100117e-06,
+      "midcell_error_over_sd": 8.96726245049971e-05
+    },
+    {
+      "class_": "reference",
+      "sensitivity": {
+        "alpha": 0.7051,
+        "displacement_observations": 2,
+        "nuisance_coefficients": 6,
+        "scaled_nuisance_singular_values": [
+          0.0008470473572599816,
+          4.76724374409046e-06
+        ],
+        "nuisance_row_rank": 2,
+        "alpha_derivative_projection_residual": 6.150841467043783e-16,
+        "interpretation": "Local sensitivity check only. With two displacements the six-nuisance Wilks comparison is not a regular identifiable fit; the new comparator supplies coefficients."
+      }
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.6037,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 2.231541618158417e-10,
+      "max_direct_endpoint_prediction_error_in_noise_units": 6.220570929357657e-07,
+      "direct_endpoint_checks": [
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.6035696147770334,
+          "whitened_prediction_error": 4.1560507793064133e-07,
+          "exact_residual_stat": 5.9914647238866765
+        },
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.6037919432033922,
+          "whitened_prediction_error": 5.825838774153837e-07,
+          "exact_residual_stat": 5.991463654970357
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.6036006062398133,
+          "whitened_prediction_error": 4.343925037812759e-07,
+          "exact_residual_stat": 5.991465430897684
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.6038292905703565,
+          "whitened_prediction_error": 6.220570929357657e-07,
+          "exact_residual_stat": 5.991464858988268
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.6035768484579602,
+          "whitened_prediction_error": 4.199189688717054e-07,
+          "exact_residual_stat": 5.991464026250749
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.6037668946437713,
+          "whitened_prediction_error": 5.584401289415047e-07,
+          "exact_residual_stat": 5.991462776258008
+        }
+      ]
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.6037,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 0.0,
+      "max_direct_endpoint_prediction_error_in_noise_units": 0.0,
+      "direct_endpoint_checks": []
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.6037,
+      "integrator_error_in_noise_units": 2.4233413740333657e-05
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7051,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 1.9730550526730894e-11,
+      "max_direct_endpoint_prediction_error_in_noise_units": 9.687776254274705e-08,
+      "direct_endpoint_checks": [
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7049589219309019,
+          "whitened_prediction_error": 5.3980192960688655e-08,
+          "exact_residual_stat": 5.991464331030502
+        },
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7053035603963714,
+          "whitened_prediction_error": 9.687776254274705e-08,
+          "exact_residual_stat": 5.991464768535499
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7050245836749677,
+          "whitened_prediction_error": 2.678060909469013e-08,
+          "exact_residual_stat": 5.9914646399320315
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7053919867561738,
+          "whitened_prediction_error": 7.477746838305506e-08,
+          "exact_residual_stat": 5.9914648623644915
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7049895884208535,
+          "whitened_prediction_error": 1.2583465071276534e-08,
+          "exact_residual_stat": 5.991464554805757
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7053161725037511,
+          "whitened_prediction_error": 9.2967332381281e-08,
+          "exact_residual_stat": 5.991464319667447
+        }
+      ]
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7051,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 0.0,
+      "max_direct_endpoint_prediction_error_in_noise_units": 0.0,
+      "direct_endpoint_checks": []
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7051,
+      "integrator_error_in_noise_units": 1.8907498035564968e-05
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7962,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 6.687750353506772e-11,
+      "max_direct_endpoint_prediction_error_in_noise_units": 5.837253189954323e-07,
+      "direct_endpoint_checks": [
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7961810586246324,
+          "whitened_prediction_error": 1.8467616631420658e-07,
+          "exact_residual_stat": 5.991465176373248
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7966735882191057,
+          "whitened_prediction_error": 5.837253189954323e-07,
+          "exact_residual_stat": 5.991462202466868
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7959710958039461,
+          "whitened_prediction_error": 3.6921957932626277e-07,
+          "exact_residual_stat": 5.991463045310523
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7965911462959708,
+          "whitened_prediction_error": 5.806615260664936e-07,
+          "exact_residual_stat": 5.991461717259519
+        }
+      ]
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7962,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 1.6371592970187976e-10,
+      "max_direct_endpoint_prediction_error_in_noise_units": 1.0197629052666205e-06,
+      "direct_endpoint_checks": [
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7989184414070267,
+          "whitened_prediction_error": 8.61170037664924e-07,
+          "exact_residual_stat": 5.991468088372135
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7995136643685697,
+          "whitened_prediction_error": 8.379733367854514e-07,
+          "exact_residual_stat": 5.991462674771919
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7988674246648328,
+          "whitened_prediction_error": 7.887033477024758e-07,
+          "exact_residual_stat": 5.991468389839611
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7992729442466131,
+          "whitened_prediction_error": 1.0197629052666205e-06,
+          "exact_residual_stat": 5.991464933102712
+        }
+      ]
+    },
+    {
+      "class_": "reference",
+      "generating_alpha": 0.7962,
+      "integrator_error_in_noise_units": 1.4302658808596264e-05
+    },
+    {
+      "max_midcell_absolute_response_error": 6.178609707196969e-10,
+      "coarse_grid_step": 0.005,
+      "refined_grid_step": 0.0025,
+      "full_forward_responses": 121,
+      "coefficient_linearization": false,
+      "truth_informed_grid": false,
+      "class_": "feedback_2x",
+      "model": "correct",
+      "noise_sd_of_mean": 9.500142503206331e-07,
+      "midcell_error_over_sd": 0.0006503702134059218
+    },
+    {
+      "max_midcell_absolute_response_error": 6.520366087336971e-10,
+      "coarse_grid_step": 0.005,
+      "refined_grid_step": 0.0025,
+      "full_forward_responses": 121,
+      "coefficient_linearization": false,
+      "truth_informed_grid": false,
+      "class_": "feedback_2x",
+      "model": "no_cubic",
+      "noise_sd_of_mean": 9.500142503206331e-07,
+      "midcell_error_over_sd": 0.0006863440295907481
+    },
+    {
+      "class_": "feedback_2x",
+      "sensitivity": {
+        "alpha": 0.7051,
+        "displacement_observations": 2,
+        "nuisance_coefficients": 6,
+        "scaled_nuisance_singular_values": [
+          0.00039701567783209337,
+          1.1290131617342549e-06
+        ],
+        "nuisance_row_rank": 2,
+        "alpha_derivative_projection_residual": 1.6952164574527435e-15,
+        "interpretation": "Local sensitivity check only. With two displacements the six-nuisance Wilks comparison is not a regular identifiable fit; the new comparator supplies coefficients."
+      }
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.6037,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 4.329299141403453e-10,
+      "max_direct_endpoint_prediction_error_in_noise_units": 1.566132095935325e-05,
+      "direct_endpoint_checks": [
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.6036681980770257,
+          "whitened_prediction_error": 1.4406779448903322e-05,
+          "exact_residual_stat": 5.991491556179405
+        },
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.6037175747618748,
+          "whitened_prediction_error": 1.5276491119678326e-05,
+          "exact_residual_stat": 5.991390100891093
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.6036809424989806,
+          "whitened_prediction_error": 1.4650065696715526e-05,
+          "exact_residual_stat": 5.9915304106801806
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.6037367822861229,
+          "whitened_prediction_error": 1.556269040703658e-05,
+          "exact_residual_stat": 5.991414713513786
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.6036866410659659,
+          "whitened_prediction_error": 1.4754372736582655e-05,
+          "exact_residual_stat": 5.991525577993617
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.603743874031625,
+          "whitened_prediction_error": 1.566132095935325e-05,
+          "exact_residual_stat": 5.991405764385491
+        }
+      ]
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.6037,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 0.0,
+      "max_direct_endpoint_prediction_error_in_noise_units": 0.0,
+      "direct_endpoint_checks": []
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.6037,
+      "integrator_error_in_noise_units": 0.00013926323962678848
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7051,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 2.1332602351264995e-11,
+      "max_direct_endpoint_prediction_error_in_noise_units": 1.46807236457817e-06,
+      "direct_endpoint_checks": [
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7050566484869546,
+          "whitened_prediction_error": 6.157990517643064e-07,
+          "exact_residual_stat": 5.9914658802046965
+        },
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7051536177944085,
+          "whitened_prediction_error": 1.3331877938226218e-06,
+          "exact_residual_stat": 5.9914580228402015
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7050710778604528,
+          "whitened_prediction_error": 7.487292524067952e-07,
+          "exact_residual_stat": 5.991467234042177
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7051818723465861,
+          "whitened_prediction_error": 1.46807236457817e-06,
+          "exact_residual_stat": 5.9914578694472365
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7050289355184832,
+          "whitened_prediction_error": 3.336329463773622e-07,
+          "exact_residual_stat": 5.991466120285124
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7051356780540352,
+          "whitened_prediction_error": 1.2308443904387826e-06,
+          "exact_residual_stat": 5.991460704989393
+        }
+      ]
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7051,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 0.0,
+      "max_direct_endpoint_prediction_error_in_noise_units": 0.0,
+      "direct_endpoint_checks": []
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7051,
+      "integrator_error_in_noise_units": 9.992623852053678e-05
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7962,
+      "model": "correct",
+      "max_grid_refinement_endpoint_change": 8.975469256711222e-10,
+      "max_direct_endpoint_prediction_error_in_noise_units": 9.073308177943186e-06,
+      "direct_endpoint_checks": [
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7960853183039692,
+          "whitened_prediction_error": 8.657178107114417e-06,
+          "exact_residual_stat": 5.9915041664628355
+        },
+        {
+          "draw": 0,
+          "alpha_endpoint": 0.7962800869944968,
+          "whitened_prediction_error": 6.5688200639591565e-06,
+          "exact_residual_stat": 5.991434135197252
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7960995265148936,
+          "whitened_prediction_error": 8.529274581768183e-06,
+          "exact_residual_stat": 5.99150580062076
+        },
+        {
+          "draw": 1,
+          "alpha_endpoint": 0.7963035122399135,
+          "whitened_prediction_error": 6.274157486487087e-06,
+          "exact_residual_stat": 5.9914343830481025
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.796036951525926,
+          "whitened_prediction_error": 9.073308177943186e-06,
+          "exact_residual_stat": 5.991508881676227
+        },
+        {
+          "draw": 2,
+          "alpha_endpoint": 0.7962432564215769,
+          "whitened_prediction_error": 7.015190626060274e-06,
+          "exact_residual_stat": 5.991430327733039
+        }
+      ]
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7962,
+      "model": "no_cubic",
+      "max_grid_refinement_endpoint_change": 0.0,
+      "max_direct_endpoint_prediction_error_in_noise_units": 0.0,
+      "direct_endpoint_checks": []
+    },
+    {
+      "class_": "feedback_2x",
+      "generating_alpha": 0.7962,
+      "integrator_error_in_noise_units": 8.12937275668764e-05
+    }
+  ],
+  "elapsed_seconds": 204.87650658399798
+}

@@ -1,0 +1,12 @@
+{
+  "branches": 48,
+  "initial_state_jump": 0.0,
+  "continuous_sensor_jump": 0.0,
+  "continuation_difference": 3.692311678626936e-09,
+  "limitations": [
+    "Programmable finite-memory realization, not material memory erasure.",
+    "Diagnostic branches at attained states are not a new class-certified campaign.",
+    "Deterministic clean responses, not a claim of statistical superiority.",
+    "Refinement checks are numerical diagnostics, not rigorous integration enclosures."
+  ]
+}

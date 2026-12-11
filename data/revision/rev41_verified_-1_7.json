@@ -1,0 +1,74 @@
+{
+  "method": "directed interval cells plus analytic bilinear remainder",
+  "prior": [
+    0.55,
+    0.85
+  ],
+  "alpha_cells": 120,
+  "qstep_upper": 0.024993761447598455,
+  "time_nodes": 1060,
+  "t_min": "1e-14",
+  "precision_decimal": 35,
+  "band_powers": [
+    -1,
+    7
+  ],
+  "rational_poles": 15,
+  "positive_modes": 16,
+  "min_residue_lower": 0.18894714596176926,
+  "b_H_upper": 1.5326999997693647,
+  "D": [
+    {
+      "lag": 1e-05,
+      "vertex_max": 0.0127121604320821,
+      "interpolation_remainder": 0.001958153490532046,
+      "zero_tail_upper": 1.1231324899131263e-05,
+      "upper": 0.014670313922614146
+    },
+    {
+      "lag": 2e-05,
+      "vertex_max": 0.00868266145027225,
+      "interpolation_remainder": 0.0019003279713517842,
+      "zero_tail_upper": 7.671207800324658e-06,
+      "upper": 0.010582989421624035
+    },
+    {
+      "lag": 4e-05,
+      "vertex_max": 0.005930432538420698,
+      "interpolation_remainder": 0.0018436530620688997,
+      "zero_tail_upper": 5.239580353971859e-06,
+      "upper": 0.007774085600489598
+    },
+    {
+      "lag": 8e-05,
+      "vertex_max": 0.004050604793724416,
+      "interpolation_remainder": 0.0017881287626833927,
+      "zero_tail_upper": 3.5787327213287705e-06,
+      "upper": 0.005838733556407809
+    },
+    {
+      "lag": 0.00016,
+      "vertex_max": 0.0027666446062149432,
+      "interpolation_remainder": 0.0017337550731952635,
+      "zero_tail_upper": 2.4443423067101846e-06,
+      "upper": 0.004500399679410207
+    },
+    {
+      "lag": 0.00032,
+      "vertex_max": 0.0018896739541110121,
+      "interpolation_remainder": 0.0016805319936045115,
+      "zero_tail_upper": 1.669532148746403e-06,
+      "upper": 0.0035702059477155236
+    },
+    {
+      "lag": 0.00064,
+      "vertex_max": 0.0012906853467279506,
+      "interpolation_remainder": 0.0016284595239111372,
+      "zero_tail_upper": 1.1403221211155569e-06,
+      "upper": 0.002919144870639088
+    }
+  ],
+  "derivative_g_upper": 21.440689486868465,
+  "derivative_gp_upper": 46.671270268020706,
+  "seconds": 183.17562958299823
+}

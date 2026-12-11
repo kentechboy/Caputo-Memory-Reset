@@ -1,0 +1,21 @@
+{
+  "cert": 20000,
+  "ret": 20000,
+  "cov": 20000,
+  "joint": 20000,
+  "excl": 0,
+  "sig_ok": 19945,
+  "tau_ok": 19962,
+  "m_ok": 20000,
+  "t_ok": 19981,
+  "trials": 20000,
+  "mismatch_readings": 0,
+  "R_over_oracle_range": [
+    1.2156862745098038,
+    1.271590909090909
+  ],
+  "median_R_range": [
+    62.0,
+    936.5
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cert": 0,
+  "ret": 0,
+  "cov": 0,
+  "joint": 0,
+  "excl": 0,
+  "sig_ok": 19953,
+  "tau_ok": 19990,
+  "m_ok": 20000,
+  "t_ok": 19980,
+  "trials": 20000,
+  "mismatch_readings": 40,
+  "R_over_oracle_range": null,
+  "median_R_range": null
+}

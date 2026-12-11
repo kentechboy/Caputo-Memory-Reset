@@ -1,0 +1,133 @@
+{
+  "design_sha256_before_simulation": "e44dea038138f1e56f572afbfc7dc3e5f42b3fdfa03049c97f07312bf23bb109",
+  "elapsed_seconds": 35.656389749608934,
+  "distinct_integrated_primary_trajectories": 180,
+  "refinement_trajectories": 9,
+  "noise_conditions": 180,
+  "noise_trials": 135000,
+  "sufficient_budget_trials": 69000,
+  "sufficient_budget_returns": 69000,
+  "sufficient_budget_joint_successes": 69000,
+  "sufficient_budget_exclusions": 0,
+  "sufficient_budget_noise_event_count": 65750,
+  "sufficient_budget_event_implication_failures": 0,
+  "certified_response_bound_violations": 0,
+  "all_tested_state_domains_satisfied": true,
+  "maximum_actual_field_relative_change": 0.08947849161221755,
+  "plans": {
+    "baseline": {
+      "chosen": 7,
+      "lag": 0.00128,
+      "epsilon": 0.027078813728099803,
+      "ball": 0.09812112055997609,
+      "reason": "valid",
+      "R_at_sigma_1e4": 188
+    },
+    "feedback_2x": {
+      "chosen": 5,
+      "lag": 0.00032,
+      "epsilon": 0.03125755516489887,
+      "ball": 0.0996286392968931,
+      "reason": "valid",
+      "R_at_sigma_1e4": 11080
+    },
+    "feedback_4x": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.10302554093386776,
+      "reason": "no lag passes the target noiseless-width requirement",
+      "R_at_sigma_1e4": null
+    },
+    "sensor_slow": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.09812112055997609,
+      "reason": "no lag passes the target noiseless-width requirement",
+      "R_at_sigma_1e4": null
+    },
+    "clearing_poor": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.10099094296569587,
+      "reason": "no lag passes the target noiseless-width requirement",
+      "R_at_sigma_1e4": null
+    },
+    "restoration_poor": {
+      "chosen": 6,
+      "lag": 0.00064,
+      "epsilon": 0.02387976728493022,
+      "ball": 0.10292112055997608,
+      "reason": "valid",
+      "R_at_sigma_1e4": 302
+    },
+    "weak_projection": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.09812112055997609,
+      "reason": "no lag passes the target noiseless-width requirement",
+      "R_at_sigma_1e4": null
+    },
+    "extra_channel": {
+      "chosen": 6,
+      "lag": 0.00064,
+      "epsilon": 0.023252119474262783,
+      "ball": 0.09812112055997609,
+      "reason": "valid",
+      "R_at_sigma_1e4": 371
+    },
+    "hidden_projection": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.09812112055997609,
+      "reason": "zero supplied leading-drive lower bound",
+      "R_at_sigma_1e4": null
+    },
+    "calibration_wide": {
+      "chosen": 6,
+      "lag": 0.00064,
+      "epsilon": 0.027549174868199813,
+      "ball": 0.10460749130676195,
+      "reason": "valid",
+      "R_at_sigma_1e4": 813
+    },
+    "prior_wide": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.23385511543550114,
+      "reason": "trajectory ball safeguard failed",
+      "R_at_sigma_1e4": null
+    },
+    "continuous_sensor_restoration": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.09812112055997609,
+      "reason": "no lag passes the target noiseless-width requirement",
+      "R_at_sigma_1e4": null
+    },
+    "no_reset_control": {
+      "chosen": -1,
+      "lag": null,
+      "epsilon": null,
+      "ball": 0.2004097905924173,
+      "reason": "trajectory ball safeguard failed",
+      "R_at_sigma_1e4": null
+    }
+  },
+  "limitations": [
+    "Fixed simulated coefficient/order grid and five restored-state pool; not physical validation.",
+    "Sufficient budgets are conservative and not optimal sample complexity.",
+    "Primary sensor initialization is programmable; nominal sensor-state carryover q0=C*xbar is a separate control.",
+    "no_reset_control means uncleared prescribed registers, not an evolved Caputo prehistory.",
+    "Calibration-wide is deterministic bound sensitivity, not statistical calibration-confidence validation.",
+    "Attempt1 is preserved; attempt2 adds an interior order and event diagnostics without changing class bounds, lags or thresholds.",
+    "Uncertified configurations indicate an inconclusive sufficient certificate, not impossibility.",
+    "Refinement values are numerical diagnostics, not rigorous integration-error bounds."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "representative": "S000, first receipt in the original prospective order",
+  "receipts": [
+    "exp37_calibration_S000.json",
+    "exp37_calibration_S001.json",
+    "exp37_calibration_S002.json",
+    "exp37_calibration_S003.json",
+    "exp37_calibration_S004.json",
+    "exp37_calibration_S005.json",
+    "exp37_calibration_S006.json",
+    "exp37_calibration_S007.json",
+    "exp37_calibration_S008.json",
+    "exp37_calibration_S009.json",
+    "exp37_calibration_S010.json",
+    "exp37_calibration_S011.json",
+    "exp37_calibration_S012.json",
+    "exp37_calibration_S013.json",
+    "exp37_calibration_S014.json",
+    "exp37_calibration_S015.json",
+    "exp37_calibration_S016.json",
+    "exp37_calibration_S017.json",
+    "exp37_calibration_S018.json",
+    "exp37_calibration_S019.json",
+    "exp37_calibration_S020.json",
+    "exp37_calibration_S021.json",
+    "exp37_calibration_S022.json",
+    "exp37_calibration_S023.json"
+  ],
+  "radii": [
+    0.04,
+    0.12,
+    0.24
+  ],
+  "lags": [
+    1e-05,
+    2e-05,
+    4e-05,
+    8e-05,
+    0.00016,
+    0.00032,
+    0.00064,
+    0.00128,
+    0.00256
+  ],
+  "horizon": "4h for every candidate",
+  "inputs": [
+    0.0,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "input_gain": [
+    0.99,
+    1.01
+  ],
+  "gain_scope": "Unknown but fixed across repetitions; added only at intervention after the same prehistory.",
+  "prior": [
+    0.55,
+    0.85
+  ],
+  "channel": [
+    1.0,
+    0.0
+  ],
+  "sigma": 0.0001,
+  "width": 0.1,
+  "eta": 0.05,
+  "sensor_time": 1e-06,
+  "restoration": 0.0002,
+  "sensor_mismatch": 2.000000003e-06,
+  "calibration_steps": [
+    1e-06,
+    1e-06
+  ],
+  "initialization": "Empty registers at age zero; natural evolved endpoints at T=.2; no instantaneous state change at intervention; sensor remains continuous.",
+  "methods": [
+    "existing arbitrary-register allowance",
+    "input-leading refinement using the bounded unforced continuation"
+  ],
+  "analytical_refinement": "12 closed bins covering the unchanged prior; added after the initial coarse-prior enclosure to reduce mixing of opposite worst-case endpoints. The coarse results are retained separately. All bins are maximized, with no generating-order input.",
+  "domain": "Strict first-exit bounds, with the same Cartesian radius/lag menu for every method. Noneligible entries are not certified, never impossible.",
+  "input_range_reason": "A logarithmic menu spans drive below, comparable with, and above the original O(1) drive. Continuous domain-boundary calculations additionally cover amplitudes between menu entries. No physical actuator power claim.",
+  "history_information": "The refined retained branch uses known empty-history age and the supplied coefficient/initial-state class; no exact registers, generating order, particular coefficients or sampled derivative extrema.",
+  "source_sha256": {
+    "experiments/45_intervention_comparison.py": "a7575d26acb5cc31c00fa237136de8d6e504631e4859fd1b7698d7f4c0479753",
+    "solver/intervention_comparison.py": "8b85dcfc7845614405c7119cf67d1049cbc64b3a12292d693e26c4557ba53a48",
+    "solver/guaranteed_return.py": "8788a78b1c4a079ace10b39cad0f1bc9e8e630303f1f842a0dd81f460cf13e68",
+    "solver/evolved_acquisition.py": "d5e5fae4402c1020a559d5562e93795bd6d8a3f699fcc35bdeea9f17bdb1cf58"
+  },
+  "receipt_sha256": {
+    "exp37_calibration_S000.json": "e604369a1dd207865f004cf5cb18a8ed12c23424b6eefa3bdf40301c22ba3e9f",
+    "exp37_calibration_S001.json": "2a9f452362d03635829af549c131cc5ec82e57de1be97dc6dd309c0be88b3a9b",
+    "exp37_calibration_S002.json": "1bddae3edc4d9743357041f850699f129ef9475ab41c945bfa78b1255a1a92c6",
+    "exp37_calibration_S003.json": "61963da029536e9a1169c0f3685e33de586e88ca296d28f0ed5794d6d8fb8dbe",
+    "exp37_calibration_S004.json": "df8ffb21de071201b04d29171119d45b745f93305c73fa05dc6584001aa2d0f5",
+    "exp37_calibration_S005.json": "b86698c2d1f44594272f5c8b007b4700b1088012034adc2dd21811571f22a303",
+    "exp37_calibration_S006.json": "94e3824dc7aae483d7a2f5327a1cf2164f292d14dee4ddfab6e9c3a6e815d711",
+    "exp37_calibration_S007.json": "23716d896ce83a7f87ca99080bd198b4c7fb36a4963984b9f723c92c85fd6d6d",
+    "exp37_calibration_S008.json": "7815503b06660d52751a19acfd0fc6cb32f4dd8ec17786a7ab44f760202ef087",
+    "exp37_calibration_S009.json": "004951ebc0e561b3791bcaa89c35e6da14147f84d6d3303485194c1fcc7b9cba",
+    "exp37_calibration_S010.json": "6003ab875f15486032f396b5577167bf5b509b73f1cb885a16b055228a1edf68",
+    "exp37_calibration_S011.json": "40b1394fa36ec1e17f22cb030790be23755d138b1827706134e82516252e2362",
+    "exp37_calibration_S012.json": "85e121ff9a297c4ab836ec1db8b920078b912357e255403ea3e0c7d304cdc67e",
+    "exp37_calibration_S013.json": "33ba2ef7fc03509557b0126e1cca069c2cb73e47513730a665daacb2778ad133",
+    "exp37_calibration_S014.json": "48e7afd7f6dd15d2e018f85692955ea6e806dc7f0b0e18cec579623b8afb0e10",
+    "exp37_calibration_S015.json": "b195b06f1a7bc6800851359143368922ef3b1220f7e956d7bd4bc3e9686c8612",
+    "exp37_calibration_S016.json": "9594515cce8d3c1afd47ae7596e25e647e0434018874caee062721947d456954",
+    "exp37_calibration_S017.json": "e5b22ac0e0ed202aa8a5e0c4c583e2346fa2d5e5ef924252c99dac616fb19247",
+    "exp37_calibration_S018.json": "3f21d5e3b85751672331617691567a1b1e5509b447e3f435f38ad1d2675e95b7",
+    "exp37_calibration_S019.json": "2b0a89cde9a83f5d3c84c482183b6e6f2d16d0483ec0f34a66b6f552181975d5",
+    "exp37_calibration_S020.json": "561c7fb4965a38e28eb0abe9526fefcfd121e87fa499aca11ade43f484123a5a",
+    "exp37_calibration_S021.json": "60225253410a5688054a3b168f34de305ee62553f47773b8ed448ce3d4281c45",
+    "exp37_calibration_S022.json": "48ce5af4b5fe4889cf24e65ecba4e28fdb73ea26663980ea3223ea098b12cf40",
+    "exp37_calibration_S023.json": "91b512bcf95fbf118eae85852f71342ef86e65eb30a2ea63979d265c6c22e160"
+  }
+}
